@@ -1,0 +1,21 @@
+{
+  "llm": {
+    "baseUrl": "http://localhost:11434/v1",
+    "apiKey": "your-key-here",
+    "model": "qwen2.5-coder:7b",
+    "temperature": 0.2,
+    "maxTokens": 8192
+  },
+  "pipeline": {
+    "maxSelfHealingAttempts": 3,
+    "stageTimeoutMs": 120000,
+    "enableCompilationValidation": true
+  },
+  "codebase": {
+    "sourceDir": "./fixture",
+    "buildTool": "maven"
+  },
+  "output": {
+    "outputDir": "./output"
+  }
+}
